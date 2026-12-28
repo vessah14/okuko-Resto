@@ -1,0 +1,9 @@
+node_modules/
+.next/
+.env*
+next-env.d.ts
+*.tsbuildinfo
+.vercel/
+.impeccable/
+_ancien-site/
+_design-vert.tar.gz
